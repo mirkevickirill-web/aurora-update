@@ -1,14 +1,17 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "rows": [
   {
    "title": "🆕 Новинки",
    "ids": [
+    "Скрудж|2026",
+    "Голодные игры: Рассвет жатвы|2026",
     "Клэйфейс|2026",
     "Битва моторов|2026",
     "Диггер|2026",
     "Сердце зверя|2026",
     "Гипотеза любви|2026",
+    "Барашек Шон и Чудище Лохматое|2026",
     "Обитель зла|2026",
     "Восставший|2026",
     "Курьер|2026",
@@ -20,10 +23,7 @@
     "Человек-паук: Новый день|2026",
     "Хитрый Койот|2026",
     "Зловещие мертвецы: Пекло|2026",
-    "Моана|2026",
-    "Ночной бизнес|2026",
-    "Давление|2026",
-    "Фьорд|2026"
+    "Моана|2026"
    ]
   },
   {
@@ -38,7 +38,6 @@
     "Иллюзия обмана 3|2025",
     "Алиса в Стране чудес|2025",
     "Грязные деньги|2026",
-    "Балерина|2025",
     "Холоп 3|2026",
     "Дракула|2025",
     "Сказка о царе Салтане (фильм, 2026)|2026",
@@ -47,6 +46,7 @@
     "Убежище|2026",
     "Новая тёща|2026",
     "Материалистка|2025",
+    "Мятеж|2026",
     "Буратино|2026",
     "Грабитель с крыши|2025"
    ]
@@ -71,24 +71,58 @@
     "Приключения жёлтого чемоданчика (фильм, 2026)|2026",
     "Хамнет|2025",
     "Аватар: Пламя и пепел|2025",
-    "Твоё сердце будет разбито|2026",
+    "Голодные игры: Рассвет жатвы|2026",
     "Давление|2026",
-    "Холоп 3|2026"
+    "Твоё сердце будет разбито|2026"
    ]
   }
  ],
  "films": [
   {
+   "id": "Скрудж|2026",
+   "title": "Скрудж",
+   "year": 2026,
+   "country": "Великобритания",
+   "desc": "«Скрудж» — британо-американский рождественский фильм 2026 года, снятый по мотивам повести Чарльза Диккенса «Рождественская песнь в прозе». Режиссёром фильма выступил Тай Уэст, сценарий написал Натаниэль Халперн.",
+   "tags": [
+    "scifi"
+   ],
+   "kp": "9834156",
+   "kpr": 7.8,
+   "imdbr": 7.2,
+   "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/9834156.jpg",
+   "trailer": "ZYLcrJvvnPM"
+  },
+  {
+   "id": "Голодные игры: Рассвет жатвы|2026",
+   "title": "Голодные игры: Рассвет жатвы",
+   "year": 2026,
+   "country": "США",
+   "desc": "«Голодные игры: Рассвет жатвы» — американский антиутопический боевик режиссёра Фрэнсиса Лоуренса по сценарию Билли Рэя, основанному на романе Сьюзен Коллинз «Рассвет жатвы».",
+   "tags": [
+    "soul",
+    "adventure",
+    "scifi"
+   ],
+   "kp": "5927239",
+   "kpr": 7.6,
+   "imdbr": 7.5,
+   "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5927239.jpg",
+   "trailer": "bEv-bVpk22Q"
+  },
+  {
    "id": "Клэйфейс|2026",
    "title": "Клэйфейс",
    "year": 2026,
-   "country": "США",
+   "country": "Великобритания",
    "desc": "«Клэйфейс» — американский полнометражный супергеройский боди-хоррор, основанный на комиксах издательства DC Comics о Глиноликом. Третья по счёту кинокартина в медиафраншизе «Вселенная DC».",
    "tags": [
     "thriller"
    ],
    "kp": "6712328",
-   "kpr": 7.4,
+   "kpr": 7.3,
    "imdbr": 7.5,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6712328.jpg",
@@ -162,6 +196,22 @@
    "trailer": "HTGKz30IyKc"
   },
   {
+   "id": "Барашек Шон и Чудище Лохматое|2026",
+   "title": "Барашек Шон и Чудище Лохматое",
+   "year": 2026,
+   "country": "Великобритания",
+   "desc": "«Барашек Шон и Чудище Лохматое» — британская полнометражная анимационная комедия 2026 года от студии Aardman Animations, созданная при помощи технологии stop-motion.",
+   "tags": [
+    "comedy"
+   ],
+   "kp": "7918531",
+   "kpr": 8.0,
+   "imdbr": 7.1,
+   "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/7918531.jpg",
+   "trailer": "436AuRA-Npo"
+  },
+  {
    "id": "Обитель зла|2026",
    "title": "Обитель зла",
    "year": 2026,
@@ -223,11 +273,11 @@
     "soul"
    ],
    "kp": "14001130",
-   "kpr": 8.5,
-   "imdbr": 9.0,
+   "kpr": 8.3,
+   "imdbr": 8.8,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/14001130.jpg",
-   "trailer": "C2KafcR8s1k"
+   "trailer": "RqjTN6XOlhI"
   },
   {
    "id": "Тенцинг|2026",
@@ -277,7 +327,7 @@
    "imdbr": 5.7,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5582050.jpg",
-   "trailer": "pGol_osVaTE"
+   "trailer": "0NjBpBCDrp8"
   },
   {
    "id": "Тони|2026",
@@ -369,56 +419,6 @@
    "trailer": "tTtftyuS680"
   },
   {
-   "id": "Ночной бизнес|2026",
-   "title": "Ночной бизнес",
-   "year": 2026,
-   "country": "США",
-   "desc": "«Ночной бизнес» — будущий художественный фильм режиссёра Деррика Борте с Расселом Кроу в главной роли. Авторами сценария стали Борте и Дэниел Форте. Экранизация романа Томаса Перри «Strip».",
-   "tags": [
-    "adventure",
-    "thriller"
-   ],
-   "kp": "7104892",
-   "kpr": 6.9,
-   "imdbr": 0.0,
-   "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/7104892.jpg",
-   "trailer": "fRTfzupv328"
-  },
-  {
-   "id": "Давление|2026",
-   "title": "Давление",
-   "year": 2026,
-   "country": "Великобритания",
-   "desc": "«Давление» — британо-французская военная драма режиссёра Энтони Мараса по сценарию Мараса и Дэвида Хэйга, основанному на одноимённой пьесе Хэйга. Премьера в США состоялась 29 мая 2026 года, в России — 18 июня.",
-   "tags": [
-    "soul",
-    "adventure"
-   ],
-   "kp": "6606844",
-   "kpr": 7.5,
-   "imdbr": 7.3,
-   "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6606844.jpg",
-   "trailer": "7ORNB-UIHHs"
-  },
-  {
-   "id": "Фьорд|2026",
-   "title": "Фьорд",
-   "year": 2026,
-   "country": "Норвегия",
-   "desc": "«Фьорд» — драматический фильм режиссёра Кристиана Мунджиу по его же сценарию.",
-   "tags": [
-    "soul"
-   ],
-   "kp": "7029820",
-   "kpr": 7.6,
-   "imdbr": 7.6,
-   "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/7029820.jpg",
-   "trailer": "4FVrtr9jw1Y"
-  },
-  {
    "id": "Последний богатырь. Колобок|2026",
    "title": "Последний богатырь. Колобок",
    "year": 2026,
@@ -468,7 +468,7 @@
    "imdbr": 0.0,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/1234808.jpg",
-   "trailer": "LO0pcFVWWXg"
+   "trailer": "obESJDYdZpU"
   },
   {
    "id": "Твоё сердце будет разбито|2026",
@@ -532,7 +532,7 @@
    "imdbr": 0.0,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6218104.jpg",
-   "trailer": "m8N1lHvNgEo"
+   "trailer": "3L19nu6NLDM"
   },
   {
    "id": "Грязные деньги|2026",
@@ -550,23 +550,6 @@
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5437609.jpg",
    "trailer": "4lbGUz8aafI"
-  },
-  {
-   "id": "Балерина|2025",
-   "title": "Балерина",
-   "year": 2025,
-   "country": "США",
-   "desc": "«Балерина» — американский фильм в жанре остросюжетного боевика. Пятый фильм франшизы «Джон Уик» и её первый полнометражный спин-офф, события которого разворачиваются между третьей и четвёртой частями.",
-   "tags": [
-    "thriller",
-    "adventure"
-   ],
-   "kp": "1047492",
-   "kpr": 7.2,
-   "imdbr": 6.8,
-   "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/1047492.jpg",
-   "trailer": "I07NgjmlnSI"
   },
   {
    "id": "Холоп 3|2026",
@@ -649,7 +632,7 @@
    "imdbr": 4.1,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/9026160.jpg",
-   "trailer": "Vgmx9YBJ0rw"
+   "trailer": "uZXTbUG1sMg"
   },
   {
    "id": "Убежище|2026",
@@ -816,7 +799,7 @@
    "imdbr": 0.0,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/8755586.jpg",
-   "trailer": "593JPJDvGeY"
+   "trailer": "S_ZpytMOtsg"
   },
   {
    "id": "Код 3|2025",
@@ -885,7 +868,7 @@
    "imdbr": 0.0,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6135670.jpg",
-   "trailer": "IcN5VTUQ_hs"
+   "trailer": "UJ21-Q5IFrY"
   },
   {
    "id": "Приключения жёлтого чемоданчика (фильм, 2026)|2026",
@@ -902,7 +885,7 @@
    "imdbr": 0.0,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6588324.jpg",
-   "trailer": "ELeXZ9Y-yKI"
+   "trailer": "_5lKjoe6hDg"
   },
   {
    "id": "Хамнет|2025",
@@ -935,7 +918,24 @@
    "imdbr": 7.2,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/570402.jpg",
-   "trailer": "2np4MTBRW_I"
+   "trailer": "DKsLmoGW9xo"
+  },
+  {
+   "id": "Давление|2026",
+   "title": "Давление",
+   "year": 2026,
+   "country": "Великобритания",
+   "desc": "«Давление» — британо-французская военная драма режиссёра Энтони Мараса по сценарию Мараса и Дэвида Хэйга, основанному на одноимённой пьесе Хэйга. Премьера в США состоялась 29 мая 2026 года, в России — 18 июня.",
+   "tags": [
+    "soul",
+    "adventure"
+   ],
+   "kp": "6606844",
+   "kpr": 7.5,
+   "imdbr": 7.3,
+   "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6606844.jpg",
+   "trailer": "7ORNB-UIHHs"
   }
  ]
 }
