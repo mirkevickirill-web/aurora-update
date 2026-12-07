@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "rows": [
   {
    "title": "🆕 Новинки",
@@ -9,10 +9,10 @@
     "Клэйфейс|2026",
     "Битва моторов|2026",
     "Диггер|2026",
-    "Сердце зверя|2026",
     "Гипотеза любви|2026",
     "Барашек Шон и Чудище Лохматое|2026",
     "Обитель зла|2026",
+    "Рокки — это я|2026",
     "Восставший|2026",
     "Курьер|2026",
     "Увидеть всё|2026",
@@ -38,14 +38,14 @@
     "Иллюзия обмана 3|2025",
     "Алиса в Стране чудес|2025",
     "Грязные деньги|2026",
+    "Одиссея|2026",
     "Холоп 3|2026",
     "Дракула|2025",
-    "Сказка о царе Салтане (фильм, 2026)|2026",
     "Обсессия|2025",
+    "Сказка о царе Салтане (фильм, 2026)|2026",
     "Невероятные приключения Шурика|2025",
     "Убежище|2026",
     "Новая тёща|2026",
-    "Материалистка|2025",
     "Мятеж|2026",
     "Буратино|2026",
     "Грабитель с крыши|2025"
@@ -58,22 +58,22 @@
     "Проект «Конец света»|2026",
     "Ангелы Ладоги|2026",
     "Майкл|2026",
-    "Как приручить дракона|2025",
+    "Одиссея|2026",
+    "Увидеть всё|2026",
     "Человек-паук: Новый день|2026",
     "Семь вёрст до рассвета|2026",
-    "Битва моторов|2026",
     "Код 3|2025",
+    "Битва моторов|2026",
     "Август|2025",
-    "Драники (фильм)|2026",
     "Горничная|2025",
+    "Драники (фильм)|2026",
     "Необычайно умные создания|2026",
     "Смешарики. Сквозь вселенные|2026",
+    "Любимая ученица Вивальди|2025",
     "Приключения жёлтого чемоданчика (фильм, 2026)|2026",
     "Хамнет|2025",
     "Аватар: Пламя и пепел|2025",
-    "Голодные игры: Рассвет жатвы|2026",
-    "Давление|2026",
-    "Твоё сердце будет разбито|2026"
+    "Давление|2026"
    ]
   }
  ],
@@ -107,7 +107,7 @@
    ],
    "kp": "5927239",
    "kpr": 7.6,
-   "imdbr": 7.5,
+   "imdbr": 7.4,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5927239.jpg",
    "trailer": "bEv-bVpk22Q"
@@ -122,8 +122,8 @@
     "thriller"
    ],
    "kp": "6712328",
-   "kpr": 7.3,
-   "imdbr": 7.5,
+   "kpr": 7.2,
+   "imdbr": 7.4,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6712328.jpg",
    "trailer": "vkXGs9VkB9M"
@@ -161,22 +161,6 @@
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5463546.jpg",
    "trailer": "qMd8SbLDaDk"
-  },
-  {
-   "id": "Сердце зверя|2026",
-   "title": "Сердце зверя",
-   "year": 2026,
-   "country": "США",
-   "desc": "«Сердце зверя» — американский триллер режиссёра Дэвида Эйера по сценарию Кэмерона Александера. Главную роль в фильме исполнил Брэд Питт. Премьера фильма в кинотеатрах США состоялась 25 сентября 2026 года.",
-   "tags": [
-    "adventure"
-   ],
-   "kp": "7077372",
-   "kpr": 7.3,
-   "imdbr": 7.1,
-   "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/7077372.jpg",
-   "trailer": "_oXbLi9uKSg"
   },
   {
    "id": "Гипотеза любви|2026",
@@ -229,6 +213,22 @@
    "trailer": "_5fUJA-2Obc"
   },
   {
+   "id": "Рокки — это я|2026",
+   "title": "Рокки — это я",
+   "year": 2026,
+   "country": "США",
+   "desc": "«Рокки — это я» — американская биографическая драма 2026 года режиссёра Питера Фаррелли по сценарию Питера Гэмбола. Главную роль Сильвестра Сталлоне исполнил Энтони Ипполито.",
+   "tags": [
+    "soul"
+   ],
+   "kp": "5582129",
+   "kpr": 8.2,
+   "imdbr": 8.2,
+   "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5582129.jpg",
+   "trailer": "xCMM4qCDuXw"
+  },
+  {
    "id": "Восставший|2026",
    "title": "Восставший",
    "year": 2026,
@@ -273,11 +273,11 @@
     "soul"
    ],
    "kp": "14001130",
-   "kpr": 8.3,
-   "imdbr": 8.8,
+   "kpr": 8.1,
+   "imdbr": 8.7,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/14001130.jpg",
-   "trailer": "RqjTN6XOlhI"
+   "trailer": "C2KafcR8s1k"
   },
   {
    "id": "Тенцинг|2026",
@@ -358,10 +358,10 @@
    ],
    "kp": "5494049",
    "kpr": 7.9,
-   "imdbr": 7.9,
+   "imdbr": 7.8,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5494049.jpg",
-   "trailer": "7Zzt6mLyJjg"
+   "trailer": "IAdqvI9ebk0"
   },
   {
    "id": "Хитрый Койот|2026",
@@ -376,8 +376,8 @@
     "scifi"
    ],
    "kp": "572477",
-   "kpr": 7.1,
-   "imdbr": 7.3,
+   "kpr": 7.0,
+   "imdbr": 7.2,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/572477.jpg",
    "trailer": "0F7d-GJev00"
@@ -468,7 +468,7 @@
    "imdbr": 0.0,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/1234808.jpg",
-   "trailer": "obESJDYdZpU"
+   "trailer": "NTHuiCJDYFs"
   },
   {
    "id": "Твоё сердце будет разбито|2026",
@@ -500,7 +500,7 @@
    "imdbr": 7.3,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5437614.jpg",
-   "trailer": "jGrXghp6wRY"
+   "trailer": "FodyplNzU0U"
   },
   {
    "id": "Иллюзия обмана 3|2025",
@@ -552,6 +552,24 @@
    "trailer": "4lbGUz8aafI"
   },
   {
+   "id": "Одиссея|2026",
+   "title": "Одиссея",
+   "year": 2026,
+   "country": "США",
+   "desc": "«Одиссея» — эпический фэнтезийный пеплум сценариста и режиссёра Кристофера Нолана, основанный на одноимённой поэме Гомера.",
+   "tags": [
+    "scifi",
+    "adventure",
+    "soul"
+   ],
+   "kp": "6385370",
+   "kpr": 8.0,
+   "imdbr": 8.3,
+   "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6385370.jpg",
+   "trailer": "xjLLXdYldzA"
+  },
+  {
    "id": "Холоп 3|2026",
    "title": "Холоп 3",
    "year": 2026,
@@ -586,22 +604,6 @@
    "trailer": "9ZV0TaSpiG8"
   },
   {
-   "id": "Сказка о царе Салтане (фильм, 2026)|2026",
-   "title": "Сказка о царе Салтане (фильм, 2026)",
-   "year": 2026,
-   "country": "Россия",
-   "desc": "«Сказка о царе Салтане» — российский фэнтезийный фильм 2026 года, снятый режиссёром Сариком Андреасяном по мотивам одноимённой сказки Александра Сергеевича Пушкина.",
-   "tags": [
-    "scifi"
-   ],
-   "kp": "5406497",
-   "kpr": 6.8,
-   "imdbr": 4.6,
-   "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5406497.jpg",
-   "trailer": "u68DsqvHvWc"
-  },
-  {
    "id": "Обсессия|2025",
    "title": "Обсессия",
    "year": 2025,
@@ -618,6 +620,22 @@
    "trailer": "Lc2NELHpI90"
   },
   {
+   "id": "Сказка о царе Салтане (фильм, 2026)|2026",
+   "title": "Сказка о царе Салтане (фильм, 2026)",
+   "year": 2026,
+   "country": "Россия",
+   "desc": "«Сказка о царе Салтане» — российский фэнтезийный фильм 2026 года, снятый режиссёром Сариком Андреасяном по мотивам одноимённой сказки Александра Сергеевича Пушкина.",
+   "tags": [
+    "scifi"
+   ],
+   "kp": "5406497",
+   "kpr": 6.8,
+   "imdbr": 4.7,
+   "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5406497.jpg",
+   "trailer": "u68DsqvHvWc"
+  },
+  {
    "id": "Невероятные приключения Шурика|2025",
    "title": "Невероятные приключения Шурика",
    "year": 2025,
@@ -632,7 +650,7 @@
    "imdbr": 4.1,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/9026160.jpg",
-   "trailer": "uZXTbUG1sMg"
+   "trailer": "Vgmx9YBJ0rw"
   },
   {
    "id": "Убежище|2026",
@@ -665,23 +683,6 @@
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6167819.jpg",
    "trailer": "1-3mLmhdXpQ"
-  },
-  {
-   "id": "Материалистка|2025",
-   "title": "Материалистка",
-   "year": 2025,
-   "country": "США",
-   "desc": "«Материалистка» — американская романтическая комедия, сценаристом и режиссёром которой стала Селин Сон. Главные роли в фильме исполнили Дакота Джонсон, Педро Паскаль и Крис Эванс.",
-   "tags": [
-    "comedy",
-    "soul"
-   ],
-   "kp": "5446941",
-   "kpr": 6.5,
-   "imdbr": 6.2,
-   "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5446941.jpg",
-   "trailer": "qMjFn6X3wqg"
   },
   {
    "id": "Буратино|2026",
@@ -731,7 +732,7 @@
    "imdbr": 8.3,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/8472578.jpg",
-   "trailer": "Flk6GFFU7e4"
+   "trailer": "wDp_MjeVAg0"
   },
   {
    "id": "Проект «Конец света»|2026",
@@ -766,24 +767,6 @@
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5364874.jpg",
    "trailer": "saYK97iC67E"
-  },
-  {
-   "id": "Как приручить дракона|2025",
-   "title": "Как приручить дракона",
-   "year": 2025,
-   "country": "США",
-   "desc": "«Как приручить дракона» — американский фэнтезийный фильм, снятый по мотивам одноимённой книги британской детской писательницы Крессиды Коуэлл, а также ремейк одноимённого мультфильма.",
-   "tags": [
-    "adventure",
-    "scifi",
-    "family"
-   ],
-   "kp": "5267432",
-   "kpr": 8.0,
-   "imdbr": 7.7,
-   "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5267432.jpg",
-   "trailer": "5QrRs2-o6Qs"
   },
   {
    "id": "Семь вёрст до рассвета|2026",
@@ -868,7 +851,23 @@
    "imdbr": 0.0,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6135670.jpg",
-   "trailer": "UJ21-Q5IFrY"
+   "trailer": "IcN5VTUQ_hs"
+  },
+  {
+   "id": "Любимая ученица Вивальди|2025",
+   "title": "Любимая ученица Вивальди",
+   "year": 2025,
+   "country": "Италия",
+   "desc": "«Любимая ученица Вивальди» — итальянско-французская историческая драма, дебютная полнометражная работа оперного режиссёра Дамиано Микьелетто.",
+   "tags": [
+    "soul"
+   ],
+   "kp": "11192668",
+   "kpr": 7.7,
+   "imdbr": 7.2,
+   "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/11192668.jpg",
+   "trailer": "vm3amp8TakM"
   },
   {
    "id": "Приключения жёлтого чемоданчика (фильм, 2026)|2026",
@@ -885,7 +884,7 @@
    "imdbr": 0.0,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6588324.jpg",
-   "trailer": "_5lKjoe6hDg"
+   "trailer": "ELeXZ9Y-yKI"
   },
   {
    "id": "Хамнет|2025",
@@ -918,7 +917,7 @@
    "imdbr": 7.2,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/570402.jpg",
-   "trailer": "DKsLmoGW9xo"
+   "trailer": "g6Xbnz6LRC8"
   },
   {
    "id": "Давление|2026",
