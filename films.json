@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "rows": [
   {
    "title": "🆕 Новинки",
@@ -9,6 +9,8 @@
     "Клэйфейс|2026",
     "Битва моторов|2026",
     "Диггер|2026",
+    "Разум и чувства|2026",
+    "Сердце зверя|2026",
     "Гипотеза любви|2026",
     "Барашек Шон и Чудище Лохматое|2026",
     "Обитель зла|2026",
@@ -21,9 +23,7 @@
     "Мятеж|2026",
     "Тони|2026",
     "Человек-паук: Новый день|2026",
-    "Хитрый Койот|2026",
-    "Зловещие мертвецы: Пекло|2026",
-    "Моана|2026"
+    "Хитрый Койот|2026"
    ]
   },
   {
@@ -31,22 +31,22 @@
    "ids": [
     "Последний богатырь. Колобок|2026",
     "Горничная|2025",
-    "Август|2025",
     "Человек-паук: Новый день|2026",
+    "Август|2025",
     "Твоё сердце будет разбито|2026",
     "Майкл|2026",
     "Иллюзия обмана 3|2025",
     "Алиса в Стране чудес|2025",
-    "Грязные деньги|2026",
     "Одиссея|2026",
+    "Грязные деньги|2026",
     "Холоп 3|2026",
     "Дракула|2025",
     "Обсессия|2025",
     "Сказка о царе Салтане (фильм, 2026)|2026",
     "Невероятные приключения Шурика|2025",
     "Убежище|2026",
-    "Новая тёща|2026",
     "Мятеж|2026",
+    "Новая тёща|2026",
     "Буратино|2026",
     "Грабитель с крыши|2025"
    ]
@@ -56,14 +56,14 @@
    "ids": [
     "Я ругаюсь|2025",
     "Проект «Конец света»|2026",
+    "Битва моторов|2026",
     "Ангелы Ладоги|2026",
     "Майкл|2026",
     "Одиссея|2026",
-    "Увидеть всё|2026",
     "Человек-паук: Новый день|2026",
     "Семь вёрст до рассвета|2026",
+    "Увидеть всё|2026",
     "Код 3|2025",
-    "Битва моторов|2026",
     "Август|2025",
     "Горничная|2025",
     "Драники (фильм)|2026",
@@ -106,7 +106,7 @@
     "scifi"
    ],
    "kp": "5927239",
-   "kpr": 7.6,
+   "kpr": 7.5,
    "imdbr": 7.4,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5927239.jpg",
@@ -123,7 +123,7 @@
    ],
    "kp": "6712328",
    "kpr": 7.2,
-   "imdbr": 7.4,
+   "imdbr": 7.3,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6712328.jpg",
    "trailer": "vkXGs9VkB9M"
@@ -139,7 +139,7 @@
     "adventure"
    ],
    "kp": "5505674",
-   "kpr": 8.0,
+   "kpr": 8.2,
    "imdbr": 0.0,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5505674.jpg",
@@ -161,6 +161,38 @@
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5463546.jpg",
    "trailer": "qMd8SbLDaDk"
+  },
+  {
+   "id": "Разум и чувства|2026",
+   "title": "Разум и чувства",
+   "year": 2026,
+   "country": "Великобритания",
+   "desc": "«Разум и чувства» — художественный фильм в жанре исторической романтической драмы режиссёра Джорджии Окли, экранизация романа Джейн Остин. Фильм вышел в 2026 году. Главные роли исполнили Дейзи Эдгар-Джонс и Эсме Крид-Майлз.",
+   "tags": [
+    "soul"
+   ],
+   "kp": "8535721",
+   "kpr": 6.7,
+   "imdbr": 7.1,
+   "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/8535721.jpg",
+   "trailer": "lGiqUoCilRQ"
+  },
+  {
+   "id": "Сердце зверя|2026",
+   "title": "Сердце зверя",
+   "year": 2026,
+   "country": "США",
+   "desc": "«Сердце зверя» — американский триллер режиссёра Дэвида Эйера по сценарию Кэмерона Александера. Главную роль в фильме исполнил Брэд Питт. Премьера фильма в кинотеатрах США состоялась 25 сентября 2026 года.",
+   "tags": [
+    "adventure"
+   ],
+   "kp": "7077372",
+   "kpr": 7.3,
+   "imdbr": 7.0,
+   "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/7077372.jpg",
+   "trailer": "_oXbLi9uKSg"
   },
   {
    "id": "Гипотеза любви|2026",
@@ -189,8 +221,8 @@
     "comedy"
    ],
    "kp": "7918531",
-   "kpr": 8.0,
-   "imdbr": 7.1,
+   "kpr": 7.9,
+   "imdbr": 7.0,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/7918531.jpg",
    "trailer": "436AuRA-Npo"
@@ -222,7 +254,7 @@
     "soul"
    ],
    "kp": "5582129",
-   "kpr": 8.2,
+   "kpr": 8.1,
    "imdbr": 8.2,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5582129.jpg",
@@ -274,7 +306,7 @@
    ],
    "kp": "14001130",
    "kpr": 8.1,
-   "imdbr": 8.7,
+   "imdbr": 8.6,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/14001130.jpg",
    "trailer": "C2KafcR8s1k"
@@ -326,8 +358,7 @@
    "kpr": 7.2,
    "imdbr": 5.7,
    "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5582050.jpg",
-   "trailer": "0NjBpBCDrp8"
+   "trailer": "pGol_osVaTE"
   },
   {
    "id": "Тони|2026",
@@ -360,7 +391,6 @@
    "kpr": 7.9,
    "imdbr": 7.8,
    "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5494049.jpg",
    "trailer": "IAdqvI9ebk0"
   },
   {
@@ -381,42 +411,6 @@
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/572477.jpg",
    "trailer": "0F7d-GJev00"
-  },
-  {
-   "id": "Зловещие мертвецы: Пекло|2026",
-   "title": "Зловещие мертвецы: Пекло",
-   "year": 2026,
-   "country": "Новая Зеландия",
-   "desc": "«Зловещие мертвецы: Пекло» — американский фильм ужасов о сверхъестественном 2026 года режиссёра Себастьяна Ваничека по его же сценарию, написанному совместно с Флораном Бернаром.",
-   "tags": [
-    "thriller"
-   ],
-   "kp": "5463793",
-   "kpr": 6.6,
-   "imdbr": 6.2,
-   "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5463793.jpg",
-   "trailer": "4t0R1dVN6K8"
-  },
-  {
-   "id": "Моана|2026",
-   "title": "Моана",
-   "year": 2026,
-   "country": "США",
-   "desc": "«Моана» — американский музыкальный фэнтезийно-приключенческий фильм режиссёра Томаса Кайла по сценарию Джареда Буша и Даны Леду Миллер.",
-   "tags": [
-    "comedy",
-    "adventure",
-    "soul",
-    "family",
-    "scifi"
-   ],
-   "kp": "5301021",
-   "kpr": 6.6,
-   "imdbr": 5.8,
-   "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5301021.jpg",
-   "trailer": "tTtftyuS680"
   },
   {
    "id": "Последний богатырь. Колобок|2026",
@@ -449,7 +443,6 @@
    "kpr": 7.6,
    "imdbr": 6.7,
    "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6750360.jpg",
    "trailer": "A44QjkJeZFI"
   },
   {
@@ -468,7 +461,7 @@
    "imdbr": 0.0,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/1234808.jpg",
-   "trailer": "NTHuiCJDYFs"
+   "trailer": "LO0pcFVWWXg"
   },
   {
    "id": "Твоё сердце будет разбито|2026",
@@ -499,8 +492,7 @@
    "kpr": 8.0,
    "imdbr": 7.3,
    "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5437614.jpg",
-   "trailer": "FodyplNzU0U"
+   "trailer": "jGrXghp6wRY"
   },
   {
    "id": "Иллюзия обмана 3|2025",
@@ -535,23 +527,6 @@
    "trailer": "3L19nu6NLDM"
   },
   {
-   "id": "Грязные деньги|2026",
-   "title": "Грязные деньги",
-   "year": 2026,
-   "country": "Великобритания",
-   "desc": "«Грязные деньги» — американский художественный фильм режиссёра Гая Ричи с Розамунд Пайк, Джейком Джилленхолом, Генри Кавиллом и Эйсой Гонсалес в главных ролях. Вышел на экраны в 2026 году, провалился в прокате.",
-   "tags": [
-    "adventure",
-    "thriller"
-   ],
-   "kp": "5437609",
-   "kpr": 7.3,
-   "imdbr": 6.3,
-   "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5437609.jpg",
-   "trailer": "4lbGUz8aafI"
-  },
-  {
    "id": "Одиссея|2026",
    "title": "Одиссея",
    "year": 2026,
@@ -567,7 +542,23 @@
    "imdbr": 8.3,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6385370.jpg",
-   "trailer": "xjLLXdYldzA"
+   "trailer": "XxILbGRsWKU"
+  },
+  {
+   "id": "Грязные деньги|2026",
+   "title": "Грязные деньги",
+   "year": 2026,
+   "country": "Великобритания",
+   "desc": "«Грязные деньги» — американский художественный фильм режиссёра Гая Ричи с Розамунд Пайк, Джейком Джилленхолом, Генри Кавиллом и Эйсой Гонсалес в главных ролях. Вышел на экраны в 2026 году, провалился в прокате.",
+   "tags": [
+    "adventure",
+    "thriller"
+   ],
+   "kp": "5437609",
+   "kpr": 7.3,
+   "imdbr": 6.3,
+   "descSource": "wikipedia",
+   "trailer": "4lbGUz8aafI"
   },
   {
    "id": "Холоп 3|2026",
@@ -616,7 +607,6 @@
    "kpr": 6.9,
    "imdbr": 7.8,
    "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/10355286.jpg",
    "trailer": "Lc2NELHpI90"
   },
   {
@@ -665,7 +655,6 @@
    "kpr": 7.2,
    "imdbr": 6.1,
    "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6548103.jpg",
    "trailer": "Rnp7bLPZMtQ"
   },
   {
@@ -731,7 +720,6 @@
    "kpr": 8.5,
    "imdbr": 8.3,
    "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/8472578.jpg",
    "trailer": "wDp_MjeVAg0"
   },
   {
@@ -766,7 +754,7 @@
    "imdbr": 0.0,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5364874.jpg",
-   "trailer": "saYK97iC67E"
+   "trailer": "v5jPYojmXN0"
   },
   {
    "id": "Семь вёрст до рассвета|2026",
@@ -781,7 +769,6 @@
    "kpr": 8.0,
    "imdbr": 0.0,
    "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/8755586.jpg",
    "trailer": "S_ZpytMOtsg"
   },
   {
@@ -831,7 +818,6 @@
    "kpr": 7.8,
    "imdbr": 7.6,
    "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/12245586.jpg",
    "trailer": "MSqnImQm5mI"
   },
   {
@@ -851,7 +837,7 @@
    "imdbr": 0.0,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6135670.jpg",
-   "trailer": "IcN5VTUQ_hs"
+   "trailer": "cYyto8CCPZw"
   },
   {
    "id": "Любимая ученица Вивальди|2025",
@@ -884,7 +870,7 @@
    "imdbr": 0.0,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6588324.jpg",
-   "trailer": "ELeXZ9Y-yKI"
+   "trailer": "_5lKjoe6hDg"
   },
   {
    "id": "Хамнет|2025",
@@ -899,7 +885,6 @@
    "kpr": 7.6,
    "imdbr": 7.8,
    "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5454868.jpg",
    "trailer": "9s7bOrWfmzM"
   },
   {
@@ -917,7 +902,7 @@
    "imdbr": 7.2,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/570402.jpg",
-   "trailer": "g6Xbnz6LRC8"
+   "trailer": "DKsLmoGW9xo"
   },
   {
    "id": "Давление|2026",
