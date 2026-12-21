@@ -1,10 +1,9 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "rows": [
   {
    "title": "🆕 Новинки",
    "ids": [
-    "Скрудж|2026",
     "Голодные игры: Рассвет жатвы|2026",
     "Клэйфейс|2026",
     "Битва моторов|2026",
@@ -12,18 +11,19 @@
     "Разум и чувства|2026",
     "Сердце зверя|2026",
     "Гипотеза любви|2026",
-    "Барашек Шон и Чудище Лохматое|2026",
     "Обитель зла|2026",
-    "Рокки — это я|2026",
     "Восставший|2026",
     "Курьер|2026",
     "Увидеть всё|2026",
     "Тенцинг|2026",
     "Бегущая|2026",
     "Мятеж|2026",
+    "Последний богатырь. Колобок|2026",
     "Тони|2026",
     "Человек-паук: Новый день|2026",
-    "Хитрый Койот|2026"
+    "Хитрый Койот|2026",
+    "Зловещие мертвецы: Пекло|2026",
+    "Моана|2026"
    ]
   },
   {
@@ -36,15 +36,15 @@
     "Твоё сердце будет разбито|2026",
     "Майкл|2026",
     "Иллюзия обмана 3|2025",
-    "Алиса в Стране чудес|2025",
     "Одиссея|2026",
+    "Алиса в Стране чудес|2025",
     "Грязные деньги|2026",
     "Холоп 3|2026",
     "Дракула|2025",
     "Обсессия|2025",
     "Сказка о царе Салтане (фильм, 2026)|2026",
-    "Невероятные приключения Шурика|2025",
     "Убежище|2026",
+    "Невероятные приключения Шурика|2025",
     "Мятеж|2026",
     "Новая тёща|2026",
     "Буратино|2026",
@@ -79,22 +79,6 @@
  ],
  "films": [
   {
-   "id": "Скрудж|2026",
-   "title": "Скрудж",
-   "year": 2026,
-   "country": "Великобритания",
-   "desc": "«Скрудж» — британо-американский рождественский фильм 2026 года, снятый по мотивам повести Чарльза Диккенса «Рождественская песнь в прозе». Режиссёром фильма выступил Тай Уэст, сценарий написал Натаниэль Халперн.",
-   "tags": [
-    "scifi"
-   ],
-   "kp": "9834156",
-   "kpr": 7.8,
-   "imdbr": 7.2,
-   "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/9834156.jpg",
-   "trailer": "ZYLcrJvvnPM"
-  },
-  {
    "id": "Голодные игры: Рассвет жатвы|2026",
    "title": "Голодные игры: Рассвет жатвы",
    "year": 2026,
@@ -110,7 +94,7 @@
    "imdbr": 7.4,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5927239.jpg",
-   "trailer": "bEv-bVpk22Q"
+   "trailer": "9UVKFX7tip0"
   },
   {
    "id": "Клэйфейс|2026",
@@ -122,7 +106,7 @@
     "thriller"
    ],
    "kp": "6712328",
-   "kpr": 7.2,
+   "kpr": 7.1,
    "imdbr": 7.3,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6712328.jpg",
@@ -156,7 +140,7 @@
     "comedy"
    ],
    "kp": "5463546",
-   "kpr": 7.4,
+   "kpr": 7.3,
    "imdbr": 7.5,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5463546.jpg",
@@ -172,7 +156,7 @@
     "soul"
    ],
    "kp": "8535721",
-   "kpr": 6.7,
+   "kpr": 6.6,
    "imdbr": 7.1,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/8535721.jpg",
@@ -212,22 +196,6 @@
    "trailer": "HTGKz30IyKc"
   },
   {
-   "id": "Барашек Шон и Чудище Лохматое|2026",
-   "title": "Барашек Шон и Чудище Лохматое",
-   "year": 2026,
-   "country": "Великобритания",
-   "desc": "«Барашек Шон и Чудище Лохматое» — британская полнометражная анимационная комедия 2026 года от студии Aardman Animations, созданная при помощи технологии stop-motion.",
-   "tags": [
-    "comedy"
-   ],
-   "kp": "7918531",
-   "kpr": 7.9,
-   "imdbr": 7.0,
-   "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/7918531.jpg",
-   "trailer": "436AuRA-Npo"
-  },
-  {
    "id": "Обитель зла|2026",
    "title": "Обитель зла",
    "year": 2026,
@@ -243,22 +211,6 @@
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/7378605.jpg",
    "trailer": "_5fUJA-2Obc"
-  },
-  {
-   "id": "Рокки — это я|2026",
-   "title": "Рокки — это я",
-   "year": 2026,
-   "country": "США",
-   "desc": "«Рокки — это я» — американская биографическая драма 2026 года режиссёра Питера Фаррелли по сценарию Питера Гэмбола. Главную роль Сильвестра Сталлоне исполнил Энтони Ипполито.",
-   "tags": [
-    "soul"
-   ],
-   "kp": "5582129",
-   "kpr": 8.1,
-   "imdbr": 8.2,
-   "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5582129.jpg",
-   "trailer": "xCMM4qCDuXw"
   },
   {
    "id": "Восставший|2026",
@@ -293,7 +245,7 @@
    "imdbr": 6.2,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/7178187.jpg",
-   "trailer": "CL2EW7WmeWo"
+   "trailer": "zck6jNALEPM"
   },
   {
    "id": "Увидеть всё|2026",
@@ -305,7 +257,7 @@
     "soul"
    ],
    "kp": "14001130",
-   "kpr": 8.1,
+   "kpr": 8.0,
    "imdbr": 8.6,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/14001130.jpg",
@@ -358,7 +310,26 @@
    "kpr": 7.2,
    "imdbr": 5.7,
    "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5582050.jpg",
    "trailer": "pGol_osVaTE"
+  },
+  {
+   "id": "Последний богатырь. Колобок|2026",
+   "title": "Последний богатырь. Колобок",
+   "year": 2026,
+   "country": "Россия",
+   "desc": "«Последний богатырь.",
+   "tags": [
+    "scifi",
+    "adventure",
+    "comedy"
+   ],
+   "kp": "8484833",
+   "kpr": 6.5,
+   "imdbr": 2.0,
+   "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/8484833.jpg",
+   "trailer": "Eyk3zGFOmmc"
   },
   {
    "id": "Тони|2026",
@@ -381,7 +352,7 @@
    "title": "Человек-паук: Новый день",
    "year": 2026,
    "country": "США",
-   "desc": "«Человек-паук: Новый день» — американский художественный фильм 2026 года режиссёра Дестина Дэниела Креттона с Томом Холландом в роли главного герою \"Человека-паука\".",
+   "desc": "«Человек-паук: Новый день» — американский художественный фильм 2026 года режиссёра Дестина Дэниела Креттона с Томом Холландом в роли главного героя Человека-паука.",
    "tags": [
     "adventure",
     "scifi",
@@ -391,7 +362,8 @@
    "kpr": 7.9,
    "imdbr": 7.8,
    "descSource": "wikipedia",
-   "trailer": "IAdqvI9ebk0"
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5494049.jpg",
+   "trailer": "7Zzt6mLyJjg"
   },
   {
    "id": "Хитрый Койот|2026",
@@ -413,22 +385,40 @@
    "trailer": "0F7d-GJev00"
   },
   {
-   "id": "Последний богатырь. Колобок|2026",
-   "title": "Последний богатырь. Колобок",
+   "id": "Зловещие мертвецы: Пекло|2026",
+   "title": "Зловещие мертвецы: Пекло",
    "year": 2026,
-   "country": "Россия",
-   "desc": "«Последний богатырь.",
+   "country": "Новая Зеландия",
+   "desc": "«Зловещие мертвецы: Пекло» — американский фильм ужасов о сверхъестественном 2026 года режиссёра Себастьяна Ваничека по его же сценарию, написанному совместно с Флораном Бернаром.",
    "tags": [
-    "scifi",
-    "adventure",
-    "comedy"
+    "thriller"
    ],
-   "kp": "8484833",
-   "kpr": 6.5,
-   "imdbr": 2.0,
+   "kp": "5463793",
+   "kpr": 6.6,
+   "imdbr": 6.2,
    "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/8484833.jpg",
-   "trailer": "Eyk3zGFOmmc"
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5463793.jpg",
+   "trailer": "4t0R1dVN6K8"
+  },
+  {
+   "id": "Моана|2026",
+   "title": "Моана",
+   "year": 2026,
+   "country": "США",
+   "desc": "«Моана» — американский музыкальный фэнтезийно-приключенческий фильм режиссёра Томаса Кайла по сценарию Джареда Буша и Даны Леду Миллер.",
+   "tags": [
+    "comedy",
+    "adventure",
+    "soul",
+    "family",
+    "scifi"
+   ],
+   "kp": "5301021",
+   "kpr": 6.6,
+   "imdbr": 5.8,
+   "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5301021.jpg",
+   "trailer": "tTtftyuS680"
   },
   {
    "id": "Горничная|2025",
@@ -443,6 +433,7 @@
    "kpr": 7.6,
    "imdbr": 6.7,
    "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6750360.jpg",
    "trailer": "A44QjkJeZFI"
   },
   {
@@ -492,6 +483,7 @@
    "kpr": 8.0,
    "imdbr": 7.3,
    "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5437614.jpg",
    "trailer": "jGrXghp6wRY"
   },
   {
@@ -511,6 +503,24 @@
    "trailer": "z3Kl3jubJ9I"
   },
   {
+   "id": "Одиссея|2026",
+   "title": "Одиссея",
+   "year": 2026,
+   "country": "США",
+   "desc": "«Одиссея» — эпический фэнтезийный пеплум сценариста и режиссёра Кристофера Нолана, основанный на одноимённой поэме Гомера.",
+   "tags": [
+    "scifi",
+    "adventure",
+    "soul"
+   ],
+   "kp": "6385370",
+   "kpr": 8.0,
+   "imdbr": 8.3,
+   "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6385370.jpg",
+   "trailer": "xjLLXdYldzA"
+  },
+  {
    "id": "Алиса в Стране чудес|2025",
    "title": "Алиса в Стране чудес",
    "year": 2025,
@@ -527,24 +537,6 @@
    "trailer": "3L19nu6NLDM"
   },
   {
-   "id": "Одиссея|2026",
-   "title": "Одиссея",
-   "year": 2026,
-   "country": "США",
-   "desc": "«Одиссея» — эпический фэнтезийный пеплум сценариста и режиссёра Кристофера Нолана, основанный на одноимённой поэме Гомера.",
-   "tags": [
-    "scifi",
-    "adventure",
-    "soul"
-   ],
-   "kp": "6385370",
-   "kpr": 8.0,
-   "imdbr": 8.3,
-   "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6385370.jpg",
-   "trailer": "XxILbGRsWKU"
-  },
-  {
    "id": "Грязные деньги|2026",
    "title": "Грязные деньги",
    "year": 2026,
@@ -558,6 +550,7 @@
    "kpr": 7.3,
    "imdbr": 6.3,
    "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5437609.jpg",
    "trailer": "4lbGUz8aafI"
   },
   {
@@ -607,6 +600,7 @@
    "kpr": 6.9,
    "imdbr": 7.8,
    "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/10355286.jpg",
    "trailer": "Lc2NELHpI90"
   },
   {
@@ -626,23 +620,6 @@
    "trailer": "u68DsqvHvWc"
   },
   {
-   "id": "Невероятные приключения Шурика|2025",
-   "title": "Невероятные приключения Шурика",
-   "year": 2025,
-   "country": "Россия",
-   "desc": "«Невероятные приключения Шурика» — российская новогодняя музыкальная комедия 2025 года производства телеканала «ТНТ» и компании «Comedy Club Production», снятая режиссёрами Романом Кимом и Мишей Семичевым.",
-   "tags": [
-    "comedy",
-    "family"
-   ],
-   "kp": "9026160",
-   "kpr": 6.4,
-   "imdbr": 4.1,
-   "descSource": "wikipedia",
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/9026160.jpg",
-   "trailer": "Vgmx9YBJ0rw"
-  },
-  {
    "id": "Убежище|2026",
    "title": "Убежище",
    "year": 2026,
@@ -655,7 +632,25 @@
    "kpr": 7.2,
    "imdbr": 6.1,
    "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6548103.jpg",
    "trailer": "Rnp7bLPZMtQ"
+  },
+  {
+   "id": "Невероятные приключения Шурика|2025",
+   "title": "Невероятные приключения Шурика",
+   "year": 2025,
+   "country": "Россия",
+   "desc": "«Невероятные приключения Шурика» — российская новогодняя музыкальная комедия 2025 года производства телеканала «ТНТ» и компании «Comedy Club Production», снятая режиссёрами Романом Кимом и Мишей Семичевым.",
+   "tags": [
+    "comedy",
+    "family"
+   ],
+   "kp": "9026160",
+   "kpr": 6.4,
+   "imdbr": 4.0,
+   "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/9026160.jpg",
+   "trailer": "uZXTbUG1sMg"
   },
   {
    "id": "Новая тёща|2026",
@@ -720,6 +715,7 @@
    "kpr": 8.5,
    "imdbr": 8.3,
    "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/8472578.jpg",
    "trailer": "wDp_MjeVAg0"
   },
   {
@@ -769,7 +765,8 @@
    "kpr": 8.0,
    "imdbr": 0.0,
    "descSource": "wikipedia",
-   "trailer": "S_ZpytMOtsg"
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/8755586.jpg",
+   "trailer": "593JPJDvGeY"
   },
   {
    "id": "Код 3|2025",
@@ -818,6 +815,7 @@
    "kpr": 7.8,
    "imdbr": 7.6,
    "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/12245586.jpg",
    "trailer": "MSqnImQm5mI"
   },
   {
@@ -837,7 +835,7 @@
    "imdbr": 0.0,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6135670.jpg",
-   "trailer": "cYyto8CCPZw"
+   "trailer": "DRZxgs5KV0I"
   },
   {
    "id": "Любимая ученица Вивальди|2025",
@@ -850,7 +848,7 @@
    ],
    "kp": "11192668",
    "kpr": 7.7,
-   "imdbr": 7.2,
+   "imdbr": 7.1,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/11192668.jpg",
    "trailer": "vm3amp8TakM"
@@ -870,7 +868,7 @@
    "imdbr": 0.0,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/6588324.jpg",
-   "trailer": "_5lKjoe6hDg"
+   "trailer": "8jIb4FcdVrU"
   },
   {
    "id": "Хамнет|2025",
@@ -885,6 +883,7 @@
    "kpr": 7.6,
    "imdbr": 7.8,
    "descSource": "wikipedia",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/5454868.jpg",
    "trailer": "9s7bOrWfmzM"
   },
   {
@@ -902,7 +901,7 @@
    "imdbr": 7.2,
    "descSource": "wikipedia",
    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/570402.jpg",
-   "trailer": "DKsLmoGW9xo"
+   "trailer": "g6Xbnz6LRC8"
   },
   {
    "id": "Давление|2026",
